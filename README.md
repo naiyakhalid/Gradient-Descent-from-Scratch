@@ -1,4 +1,4 @@
-# Gradient Descent from Scratch: A Practical Comparison of Batch, SGD, and Mini-Batch GD
+# Gradient Descent from ScratchBatch, Stochastic and Mini-Batch Comparison (Python, NumPy)
 
 ## Project Overview
 This project demonstrates how different optimization algorithms train a Linear Regression model to predict employee salaries based on years of experience.
