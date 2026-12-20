@@ -1,4 +1,6 @@
 # Gradient Descent from Scratch- Batch, Stochastic and Mini-Batch Comparison (Python, NumPy)
+### Kaggle Link: 
+https://www.kaggle.com/code/naiyakhalid/gradient-descent-from-scratch-batch-sgd-mini
 
 ## Project Overview
 This project demonstrates how different optimization algorithms train a Linear Regression model to predict employee salaries based on years of experience.
